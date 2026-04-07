@@ -255,7 +255,8 @@ if (profileImage) {
 
 document.querySelectorAll('.project-shot').forEach((image) => {
   image.addEventListener('error', () => {
-    image.src = 'profile-placeholder.svg';
+    image.src = 'project-placeholder.svg';
+    image.classList.add('is-placeholder');
   });
 });
 
