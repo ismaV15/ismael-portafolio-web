@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio personal de Ismael Alexander Ávalos Sarmiento, desarrollador fullstack con enfoque en soluciones web y soporte técnico."
+    />
+    <title>Ismael Ávalos | Desarrollador Fullstack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#inicio" class="logo">
+          <span class="logo-dot"></span>
+          <span>Ismael.dev</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links" id="main-nav">
+          <a href="#inicio" data-i18n="nav.home">Inicio</a>
+          <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+          <a href="#proyectos" data-i18n="nav.journey">Trayectoria</a>
+          <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+          <a href="#idiomas" data-i18n="nav.languages">Idiomas</a>
+          <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+          <a href="Ismael_CV.pdf" target="_blank" rel="noreferrer" data-i18n="nav.cv">CV</a>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button class="lang-btn active" data-lang="es">ES</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <a href="#contacto" class="btn btn-small" data-i18n="nav.cta">Hablemos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container section" id="inicio">
+        <div class="hero-layout">
+          <figure class="hero-photo reveal">
+            <img src="foto reto.png" alt="Foto de perfil de Ismael Ávalos" id="profile-image" />
+          </figure>
+
+          <div class="hero-content">
+            <div class="pill reveal">
+              <span class="pill-glow"></span>
+              <span data-i18n="hero.availability">Disponible para oportunidades y proyectos 2026</span>
+            </div>
+
+            <h1 class="hero-title reveal delay-1">
+              Ismael Alexander Ávalos Sarmiento, <span data-i18n="hero.role">Desarrollador Fullstack</span>.
+            </h1>
+
+            <p class="hero-subtitle reveal delay-2" data-i18n="hero.bio">
+              Profesional técnico apasionado por la tecnología, con formación en
+              Informática Inteligente en ITCA-FEPADE. Cuento con experiencia práctica
+              en soporte técnico gubernamental, desarrollo web freelance y atención al cliente.
+            </p>
+
+            <div class="hero-cta reveal delay-3">
+              <a class="btn" href="#proyectos" data-i18n="hero.projects">Ver proyectos</a>
+              <a class="btn btn-ghost" href="#contacto" data-i18n="hero.contact">Contactarme</a>
+              <a class="btn btn-ghost" href="Ismael_CV.pdf" target="_blank" rel="noreferrer" data-i18n="hero.download">Descargar CV</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal delay-3">
+          <article class="card stat">
+            <h3>2024-2026</h3>
+            <p data-i18n="stats.education">Tec. en Ing. en Informática Inteligente</p>
+          </article>
+          <article class="card stat">
+            <h3>3+</h3>
+            <p data-i18n="stats.areas">Áreas clave: web, soporte, datos</p>
+          </article>
+          <article class="card stat">
+            <h3>2</h3>
+            <p data-i18n="stats.languages">Idiomas: español nativo e inglés intermedio</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="sobre-mi">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="about.kicker">Sobre mí</p>
+          <h2 data-i18n="about.title">Perfil técnico con enfoque práctico</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3 data-i18n="about.profileTitle">Perfil Personal</h3>
+            <p data-i18n="about.profileText">
+              Busco aportar soluciones tecnológicas integrales, eficientes y creativas
+              en entornos dinámicos, colaborando en equipos de alto rendimiento a nivel
+              nacional e internacional.
+            </p>
+          </article>
+          <article class="card reveal delay-1">
+            <h3 data-i18n="about.educationTitle">Formación</h3>
+            <p data-i18n="about.educationText">
+              ITCA-FEPADE. Tec. en Ingeniería en Informática Inteligente (2024 - 2026).
+              Conocimientos destacados en automatización, robótica, cloud computing,
+              ciberseguridad, IoT, machine learning y análisis de datos.
+            </p>
+          </article>
+          <article class="card reveal delay-2">
+            <h3 data-i18n="about.skillsTitle">Habilidades Técnicas</h3>
+            <ul class="chip-list">
+              <li data-i18n="skills.1">Administración de servidores</li>
+              <li data-i18n="skills.2">Windows Server / Linux</li>
+              <li data-i18n="skills.3">Bases de datos</li>
+              <li data-i18n="skills.4">HTML / CSS</li>
+              <li data-i18n="skills.5">Programación lógica</li>
+              <li data-i18n="skills.6">Multimedia y UX/UI</li>
+              <li data-i18n="skills.7">Looker Studio</li>
+              <li data-i18n="skills.8">Soporte técnico</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="proyectos">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="journey.kicker">Proyectos</p>
+          <h2 data-i18n="journey.title">Trayectoria y aportes destacados</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project reveal">
+            <p class="project-type" data-i18n="journey.p1type">Freelance</p>
+            <h3 data-i18n="journey.p1title">Startup CodeChero</h3>
+            <p data-i18n="journey.p1text">
+              Diseño, desarrollo y mantenimiento de sitios web adaptables a las
+              necesidades de los clientes. Implementación de soluciones tecnológicas
+              para optimizar presencia digital.
+            </p>
+            <a href="#contacto" aria-label="Contactar para conocer más" data-i18n="journey.more">Conocer más</a>
+          </article>
+
+          <article class="card project reveal delay-1">
+            <p class="project-type" data-i18n="journey.p2type">Soporte técnico</p>
+            <h3 data-i18n="journey.p2title">Dirección General de Migración y Extranjería de El Salvador</h3>
+            <p data-i18n="journey.p2text">
+              Asistencia técnica de primer y segundo nivel en hardware y software,
+              mantenimiento preventivo y correctivo, garantizando la continuidad
+              operativa de sistemas.
+            </p>
+            <a href="#experiencia" aria-label="Ver experiencia laboral" data-i18n="journey.detail">Ver detalle</a>
+          </article>
+
+          <article class="card project reveal delay-2">
+            <p class="project-type" data-i18n="journey.p3type">Atención al cliente</p>
+            <h3 data-i18n="journey.p3title">EPA</h3>
+            <p data-i18n="journey.p3text">
+              Asesoramiento técnico personalizado para selección de productos,
+              cumplimiento de metas comerciales y gestión de servicio al cliente
+              con enfoque en calidad.
+            </p>
+            <a href="#experiencia" aria-label="Ver experiencia en EPA" data-i18n="journey.detail">Ver detalle</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="galerias-proyectos">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="gallery.kicker">Evidencia de proyectos</p>
+          <h2 data-i18n="gallery.title">Galerias privadas de desarrollo</h2>
+          <p class="gallery-intro" data-i18n="gallery.intro">
+            Estos proyectos no se muestran en vivo por acuerdos de propiedad intelectual,
+            pero comparto capturas y documentacion tecnica para evidenciar alcance y resultados.
+          </p>
+        </div>
+
+        <div class="project-galleries">
+          <article class="card gallery-project reveal">
+            <div class="gallery-head">
+              <p class="project-type">Caso academico</p>
+              <h3 data-i18n="gallery.desercion.title">Desercion Escolar</h3>
+            </div>
+            <p data-i18n="gallery.desercion.text">
+              Plataforma analitica para identificar riesgo de abandono estudiantil mediante indicadores,
+              alertas tempranas, segmentacion por centro educativo y paneles de seguimiento.
+            </p>
+            <p class="ip-note" data-i18n="gallery.ip">
+              Acceso restringido por propiedad intelectual y manejo de datos sensibles.
+            </p>
+
+            <div class="shots-grid">
+              <a href="assets/projects/desercion-escolar/shots/01-dashboard.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura 1 de Desercion Escolar">
+                <img class="project-shot" src="assets/projects/desercion-escolar/shots/01-dashboard.png" alt="Captura de panel principal de Desercion Escolar" />
+              </a>
+              <a href="assets/projects/desercion-escolar/shots/02-reportes.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura 2 de Desercion Escolar">
+                <img class="project-shot" src="assets/projects/desercion-escolar/shots/02-reportes.png" alt="Captura de modulo de reportes de Desercion Escolar" />
+              </a>
+              <a href="assets/projects/desercion-escolar/shots/03-alertas.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura 3 de Desercion Escolar">
+                <img class="project-shot" src="assets/projects/desercion-escolar/shots/03-alertas.png" alt="Captura de alertas de riesgo en Desercion Escolar" />
+              </a>
+            </div>
+
+            <div class="docs-row">
+              <span data-i18n="gallery.docs">Documentacion</span>
+              <a href="assets/projects/desercion-escolar/docs/README.txt" target="_blank" rel="noreferrer" data-i18n="gallery.docs.open">Ver archivos sugeridos</a>
+            </div>
+          </article>
+
+          <article class="card gallery-project reveal delay-1">
+            <div class="gallery-head">
+              <p class="project-type">Sistema institucional</p>
+              <h3>SIGUI</h3>
+            </div>
+            <p data-i18n="gallery.sigui.text">
+              Sistema web institucional para controlar procesos internos, autorizaciones por rol,
+              trazabilidad de cambios y consolidacion de informacion operativa en tiempo real.
+            </p>
+            <p class="ip-note" data-i18n="gallery.ip">
+              Acceso restringido por propiedad intelectual y manejo de datos sensibles.
+            </p>
+
+            <div class="shots-grid">
+              <a href="assets/projects/sigui/shots/01-inicio.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura 1 de SIGUI">
+                <img class="project-shot" src="assets/projects/sigui/shots/01-inicio.png" alt="Captura de inicio de SIGUI" />
+              </a>
+              <a href="assets/projects/sigui/shots/02-modulos.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura 2 de SIGUI">
+                <img class="project-shot" src="assets/projects/sigui/shots/02-modulos.png" alt="Captura de modulos de SIGUI" />
+              </a>
+              <a href="assets/projects/sigui/shots/03-reportes.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura 3 de SIGUI">
+                <img class="project-shot" src="assets/projects/sigui/shots/03-reportes.png" alt="Captura de reportes de SIGUI" />
+              </a>
+            </div>
+
+            <div class="docs-row">
+              <span data-i18n="gallery.docs">Documentacion</span>
+              <a href="assets/projects/sigui/docs/README.txt" target="_blank" rel="noreferrer" data-i18n="gallery.docs.open">Ver archivos sugeridos</a>
+            </div>
+          </article>
+
+          <article class="card gallery-project reveal delay-2">
+            <div class="gallery-head">
+              <p class="project-type">Sistema de gestion</p>
+              <h3>Zanconato</h3>
+            </div>
+            <p data-i18n="gallery.zanconato.text">
+              Sistema administrativo escolar con dashboard de indicadores, gestion de pagos,
+              talonarios por estudiante, control de usuarios y reportes para seguimiento financiero.
+            </p>
+            <p class="ip-note" data-i18n="gallery.ip">
+              Acceso restringido por propiedad intelectual y manejo de datos sensibles.
+            </p>
+
+            <div class="shots-grid">
+              <a href="assets/projects/zanconato/shots/01-panel.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura del dashboard de Zanconato">
+                <img class="project-shot" src="assets/projects/zanconato/shots/01-panel.png" alt="Dashboard general del sistema Zanconato" />
+              </a>
+              <a href="assets/projects/zanconato/shots/02-procesos.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura de gestion de pagos de Zanconato">
+                <img class="project-shot" src="assets/projects/zanconato/shots/02-procesos.png" alt="Modulo de gestion e historial de pagos en Zanconato" />
+              </a>
+              <a href="assets/projects/zanconato/shots/03-detalle.png" target="_blank" rel="noreferrer" class="shot-link" aria-label="Abrir captura de talonarios de Zanconato">
+                <img class="project-shot" src="assets/projects/zanconato/shots/03-detalle.png" alt="Vista de talonarios y filtros de estudiantes en Zanconato" />
+              </a>
+            </div>
+
+            <div class="docs-row">
+              <span data-i18n="gallery.docs">Documentacion</span>
+              <a href="assets/projects/zanconato/docs/README.txt" target="_blank" rel="noreferrer" data-i18n="gallery.docs.open">Ver archivos sugeridos</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="experiencia">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="exp.kicker">Experiencia</p>
+          <h2 data-i18n="exp.title">Experiencia laboral</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-item reveal">
+            <span data-i18n="exp.e1date">Enero 2025 - Actualidad</span>
+            <h3 data-i18n="exp.e1title">Desarrollador Web (Freelance) - Startup CodeChero</h3>
+            <p data-i18n="exp.e1text">
+              Diseño, desarrollo y mantenimiento de sitios web, además de
+              implementaciones para fortalecer la presencia digital de clientes.
+            </p>
+          </article>
+          <article class="card timeline-item reveal delay-1">
+            <span data-i18n="exp.e2date">Febrero 2025 - Diciembre 2025</span>
+            <h3 data-i18n="exp.e2title">Técnico de Soporte - DGME El Salvador</h3>
+            <p data-i18n="exp.e2text">
+              Soporte técnico de primer y segundo nivel en hardware/software,
+              con mantenimiento preventivo y correctivo de equipos.
+            </p>
+          </article>
+          <article class="card timeline-item reveal delay-2">
+            <span data-i18n="exp.e3date">Junio 2021 - Abril 2022</span>
+            <h3 data-i18n="exp.e3title">Asesor de Ventas - EPA</h3>
+            <p data-i18n="exp.e3text">
+              Atención al cliente, asesoramiento técnico en selección de productos
+              y cumplimiento de metas comerciales.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="idiomas">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="lang.kicker">Idiomas</p>
+          <h2 data-i18n="lang.title">Comunicación para entornos colaborativos</h2>
+        </div>
+
+        <div class="timeline lang-grid">
+          <article class="card timeline-item reveal">
+            <span data-i18n="lang.l1">Español</span>
+            <h3 data-i18n="lang.l1level">Nativo</h3>
+            <p data-i18n="lang.l1text">Dominio completo oral y escrito.</p>
+          </article>
+          <article class="card timeline-item reveal delay-1">
+            <span data-i18n="lang.l2">Inglés</span>
+            <h3 data-i18n="lang.l2level">Intermedio</h3>
+            <p data-i18n="lang.l2text">Comprensión y comunicación funcional en contexto técnico.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="contacto">
+        <div class="contact-card reveal">
+          <p class="kicker" data-i18n="contact.kicker">Contacto</p>
+          <h2 data-i18n="contact.title">¿Creamos algo potente juntos?</h2>
+          <p data-i18n="contact.text">
+            Estoy listo para colaborar en desarrollo web, soporte técnico e
+            implementación de soluciones que ayuden a crecer tu proyecto.
+          </p>
+          <div class="contact-links">
+            <a class="btn" href="mailto:ismaelalex21@gmail.com">ismaelalex21@gmail.com</a>
+            <a class="btn btn-ghost" href="tel:+50371710180">+503 7171-0180</a>
+            <a
+              class="btn btn-ghost"
+              href="https://www.linkedin.com/in/ismael-sarmiento-234877232"
+              target="_blank"
+              rel="noreferrer"
+              >LinkedIn</a
+            >
+            <a class="btn btn-ghost" href="Ismael_CV.pdf" target="_blank" rel="noreferrer" data-i18n="contact.cv">Descargar CV</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p data-i18n="footer.copy">Copyright © 2026 Ismael.dev. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="project-lightbox" aria-hidden="true" role="dialog" aria-label="Visor de imagenes de proyectos">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor">×</button>
+      <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Imagen anterior">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="profile-placeholder.svg" alt="Vista ampliada de evidencia del proyecto" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox-nav next" id="lightbox-next" aria-label="Imagen siguiente">›</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
